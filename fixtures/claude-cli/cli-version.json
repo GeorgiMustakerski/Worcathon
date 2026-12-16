@@ -1,0 +1,19 @@
+{
+  "version": "2.1.332",
+  "raw": "2.1.332 (Claude Code)",
+  "recordedAt": "2026-12-16T13:21:17.106Z",
+  "resolvedAs": "exe",
+  "command": [
+    "claude",
+    "-p",
+    "--tools",
+    "WebSearch",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--no-session-persistence",
+    "--strict-mcp-config",
+    "--allowedTools",
+    "WebSearch"
+  ]
+}

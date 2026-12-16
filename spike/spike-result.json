@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "reason": "3 of 3 claims returned titles and URLs in one raw shape",
+  "recordedAt": "2026-12-16T13:21:17.106Z",
+  "cliVersion": "2.1.332",
+  "cliResolvedAs": "exe",
+  "command": [
+    "claude",
+    "-p",
+    "--tools",
+    "WebSearch",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--no-session-persistence",
+    "--strict-mcp-config",
+    "--allowedTools",
+    "WebSearch"
+  ],
+  "neededAllowedTools": true,
+  "initTools": [
+    "WebSearch"
+  ],
+  "resultShape": "tool_use_result",
+  "excerpts": "absent",
+  "excerptFields": [],
+  "modelSummaryPresent": true,
+  "publishedField": null,
+  "claims": [
+    {
+      "id": "water-boils-100c",
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 9151,
+      "resultCount": 17,
+      "fixture": "fixtures/claude-cli/2.1.332/websearch/water-boils-100c.ndjson",
+      "stderrClass": "none"
+    },
+    {
+      "id": "great-wall-visible-from-space",
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 10350,
+      "resultCount": 20,
+      "fixture": "fixtures/claude-cli/2.1.332/websearch/great-wall-visible-from-space.ndjson",
+      "stderrClass": "none"
+    },
+    {
+      "id": "eiffel-tower-height",
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 8749,
+      "resultCount": 20,
+      "fixture": "fixtures/claude-cli/2.1.332/websearch/eiffel-tower-height.ndjson",
+      "stderrClass": "none"
+    }
+  ]
+}
