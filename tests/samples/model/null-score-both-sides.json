@@ -1,0 +1,1 @@
+{"synthetic":true,"structured_output":{"verifiable":true,"assessments":[{"url":"https://a.example/","stance":"supports","strength":"strong"},{"url":"https://b.example/","stance":"contradicts","strength":"strong"}],"score":null,"explanation":"x","limitations":[]}}

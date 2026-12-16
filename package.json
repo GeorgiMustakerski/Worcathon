@@ -21,7 +21,9 @@
     "spike:live": "tsx scripts/spike/run-spike.ts",
     "spike:verify": "vitest run tests/spike",
     "fixtures:record-errors": "tsx scripts/fixtures/record-cli-errors.ts",
-    "search:live": "tsx scripts/search-live.ts"
+    "search:live": "tsx scripts/search-live.ts",
+    "fixtures:record-model": "tsx scripts/fixtures/record-model.ts",
+    "check:live": "tsx scripts/check-live.ts"
   },
   "dependencies": {
     "@eslint/js": "10.0.1",
@@ -39,6 +41,7 @@
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0",
     "vite": "8.4.4",
-    "vitest": "5.1.2"
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
   }
 }

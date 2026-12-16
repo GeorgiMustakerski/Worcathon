@@ -1,0 +1,215 @@
+{
+  "duration_api_ms": 15106,
+  "stop_reason": "tool_use",
+  "session_id": "<ID>",
+  "total_cost_usd": 0.0757868,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4970,
+    "cache_read_input_tokens": 1394,
+    "output_tokens": 1787,
+    "output_tokens_details": {
+      "thinking_tokens": 318
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4970,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1787,
+        "cache_read_input_tokens": 1394,
+        "cache_creation_input_tokens": 4970,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4970
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 1787,
+      "cacheReadInputTokens": 1394,
+      "cacheCreationInputTokens": 4970,
+      "webSearchRequests": 0,
+      "costUSD": 0.0757868,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 318,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 4970,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"verifiable\":true,\"assessments\":[{\"url\":\"https://www.toureiffel.paris/en/news/history-and-culture/300-330-meters-story-towers-height\",\"stance\":\"supports\",\"strength\":\"moderate\"},{\"url\":\"https://www.toureiffel.paris/en/the-monument/key-figures\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.wikipedia.com/wiki/Tour_Eiffel\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.skyscrapercenter.com/building/id/9410\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.skyscrapercenter.com/paris/eiffel-tower/9410\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://awards-api.skyscrapercenter.com/building/eiffel-tower/9410\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://structurae.net/projects/eiffel-tower\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://structurae.net/structures/eiffel-tower\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://structurae.net/en/structures/20000021\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://mobileapps.wikiwand.com/en/Tour_Eiffel\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.wikiwand.com/simple/articles/Eiffel_Tower\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.worldatlas.com/articles/how-tall-is-the-eiffel-tower.html\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://ponderworthy.com/eiffel-tower-height-in-meters-why-the-iron-lady-keeps-growing-19yz\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://all-andorra.com/eiffel-tower/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://livemore.yha.org.uk/fascinating-facts-about-the-eiffel-tower-the-shard/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.wral.com/eiffel-tower-fast-facts/18398593/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.aol.com/news/eiffel-tower-fast-facts-200921340.html\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://flic.kr/photos/tags/OpenStreetMap.\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://divisare.com/projects/383330-mariano-de-angelis-eiffel-tower\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://app.ar-tour.com/guides/paris-day-3-in-development/eiffel-tower\",\"stance\":\"irrelevant\",\"strength\":\"weak\"}],\"score\":7,\"explanation\":\"Every source excerpt is empty, so the only usable evidence is in the titles. The tower's official operator has a page titled \\\"From 300 to 330 meters: the story of the Tower's height.\\\" That title directly links the tower's height to 330 metres, and it comes from the most authoritative publisher in the set. No other title gives a height figure, though several of them are about the tower's height or general facts about it. Nothing in the set contradicts the claim. The support is consistent but thin, because it rests on one title rather than on any article text.\",\"limitations\":[\"All source excerpts are empty, so only titles could be evaluated.\",\"Only one source title mentions a specific height (330 m), and it comes from a single publisher.\",\"Without the article text, it is unclear whether 330 m is the current height or a historical figure, or whether it includes antennas.\",\"Several sources are duplicates or mirrors (Structurae, Skyscraper Center, Wikiwand), which limits independence.\"]}",
+  "structured_output": {
+    "verifiable": true,
+    "assessments": [
+      {
+        "url": "https://www.toureiffel.paris/en/news/history-and-culture/300-330-meters-story-towers-height",
+        "stance": "supports",
+        "strength": "moderate"
+      },
+      {
+        "url": "https://www.toureiffel.paris/en/the-monument/key-figures",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.wikipedia.com/wiki/Tour_Eiffel",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.skyscrapercenter.com/building/id/9410",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.skyscrapercenter.com/paris/eiffel-tower/9410",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://awards-api.skyscrapercenter.com/building/eiffel-tower/9410",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://structurae.net/projects/eiffel-tower",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://structurae.net/structures/eiffel-tower",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://structurae.net/en/structures/20000021",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://mobileapps.wikiwand.com/en/Tour_Eiffel",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.wikiwand.com/simple/articles/Eiffel_Tower",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.worldatlas.com/articles/how-tall-is-the-eiffel-tower.html",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://ponderworthy.com/eiffel-tower-height-in-meters-why-the-iron-lady-keeps-growing-19yz",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://all-andorra.com/eiffel-tower/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://livemore.yha.org.uk/fascinating-facts-about-the-eiffel-tower-the-shard/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.wral.com/eiffel-tower-fast-facts/18398593/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.aol.com/news/eiffel-tower-fast-facts-200921340.html",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://flic.kr/photos/tags/OpenStreetMap.",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://divisare.com/projects/383330-mariano-de-angelis-eiffel-tower",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://app.ar-tour.com/guides/paris-day-3-in-development/eiffel-tower",
+        "stance": "irrelevant",
+        "strength": "weak"
+      }
+    ],
+    "score": 7,
+    "explanation": "Every source excerpt is empty, so the only usable evidence is in the titles. The tower's official operator has a page titled \"From 300 to 330 meters: the story of the Tower's height.\" That title directly links the tower's height to 330 metres, and it comes from the most authoritative publisher in the set. No other title gives a height figure, though several of them are about the tower's height or general facts about it. Nothing in the set contradicts the claim. The support is consistent but thin, because it rests on one title rather than on any article text.",
+    "limitations": [
+      "All source excerpts are empty, so only titles could be evaluated.",
+      "Only one source title mentions a specific height (330 m), and it comes from a single publisher.",
+      "Without the article text, it is unclear whether 330 m is the current height or a historical figure, or whether it includes antennas.",
+      "Several sources are duplicates or mirrors (Structurae, Skyscraper Center, Wikiwand), which limits independence."
+    ]
+  },
+  "ttft_ms": 5222,
+  "type": "result",
+  "duration_ms": 15369,
+  "uuid": "<ID>",
+  "ttft_stream_ms": 1687,
+  "time_to_request_ms": 240,
+  "first_content_frame_ms": 1687,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-12T18:18:07.590Z"
+}

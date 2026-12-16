@@ -1,0 +1,216 @@
+{
+  "duration_api_ms": 17192,
+  "stop_reason": "tool_use",
+  "session_id": "<ID>",
+  "total_cost_usd": 0.08324680000000001,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5185,
+    "cache_read_input_tokens": 1394,
+    "output_tokens": 2074,
+    "output_tokens_details": {
+      "thinking_tokens": 379
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5185,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2074,
+        "cache_read_input_tokens": 1394,
+        "cache_creation_input_tokens": 5185,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5185
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2074,
+      "cacheReadInputTokens": 1394,
+      "cacheCreationInputTokens": 5185,
+      "webSearchRequests": 0,
+      "costUSD": 0.08324680000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 379,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 5185,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"verifiable\":true,\"assessments\":[{\"url\":\"https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf\",\"stance\":\"contradicts\",\"strength\":\"moderate\"},{\"url\":\"https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/?print=true\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.scientificamerican.com/article/no-you-cant-see-the-great-wall-of-china-from-space/\",\"stance\":\"contradicts\",\"strength\":\"moderate\"},{\"url\":\"https://www.universetoday.com/articles/can-you-see-the-great-wall-of-china-from-space\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://universetoday.com/tag/yang-liwei\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.universetoday.com/86004/can-you-see-the-great-wall-of-china-from-space/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://universetoday.com/25364/can-you-see-the-great-wall-of-china-from-space/amp\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.universetoday.com/25364/can-you-see-the-great-wall-of-china-from-space\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.livescience.com/34212-great-wall-of-china-only-manmade-object-visible-from-space.html\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3972694\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.snopes.com/science/greatwal.htm\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://webarchive.library.unt.edu/eot2008/20080917153200/http://www.nasa.gov/vision/space/workinginspace/great_wall.html\",\"stance\":\"contradicts\",\"strength\":\"moderate\"},{\"url\":\"https://www.ripleys.com/stories/great-wall-of-china-from-space\",\"stance\":\"contradicts\",\"strength\":\"weak\"},{\"url\":\"https://www.nbcnews.com/news/amp/wbna3131136\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.travelchinaguide.com/china_great_wall/facts/seen-from-space.htm\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.livescience.com/human-made-structures-seen-from-space\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth\",\"stance\":\"contradicts\",\"strength\":\"moderate\"},{\"url\":\"https://phys.org/news/2005-05-china-wall-great-view-space.amp\",\"stance\":\"contradicts\",\"strength\":\"moderate\"}],\"score\":2,\"explanation\":\"None of the sources includes excerpt text, so the only evidence is their titles and URLs. Several of these clearly reject the claim. A NASA document is titled \\\"Great Wall less great from space,\\\" and an archived NASA page and a Phys.org reprint use the headline \\\"China's Wall Less Great in View from Space.\\\" A Scientific American URL reads \\\"no, you can't see the Great Wall of China from space.\\\" Al Jazeera's headline says China's astronaut \\\"shatters a myth,\\\" and Ripley's labels the claim a \\\"Space Myth.\\\" Most of the other sources only ask the question in their titles, so their stance can't be determined. No source title or URL suggests the claim is true. Taken together, the available signals point against the claim, but I can't give a lower score because the article contents weren't available.\",\"limitations\":[\"Every excerpt is empty, so stances come only from titles and URL slugs.\",\"Most titles are questions or generic and give no stance information.\",\"Several sources are duplicates or reprints of the same material (NASA/UNT archive/Phys.org, several Universe Today URLs), so they aren't independent.\",\"No publication dates were given, so recency can't be judged.\",\"The claim's terms are vague: 'space' could mean low orbit or farther away, and visibility conditions vary, but without the article text these nuances can't be assessed.\"]}",
+  "structured_output": {
+    "verifiable": true,
+    "assessments": [
+      {
+        "url": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
+        "stance": "contradicts",
+        "strength": "moderate"
+      },
+      {
+        "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/?print=true",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.scientificamerican.com/article/no-you-cant-see-the-great-wall-of-china-from-space/",
+        "stance": "contradicts",
+        "strength": "moderate"
+      },
+      {
+        "url": "https://www.universetoday.com/articles/can-you-see-the-great-wall-of-china-from-space",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://universetoday.com/tag/yang-liwei",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.universetoday.com/86004/can-you-see-the-great-wall-of-china-from-space/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://universetoday.com/25364/can-you-see-the-great-wall-of-china-from-space/amp",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.universetoday.com/25364/can-you-see-the-great-wall-of-china-from-space",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.livescience.com/34212-great-wall-of-china-only-manmade-object-visible-from-space.html",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972694",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.snopes.com/science/greatwal.htm",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://webarchive.library.unt.edu/eot2008/20080917153200/http://www.nasa.gov/vision/space/workinginspace/great_wall.html",
+        "stance": "contradicts",
+        "strength": "moderate"
+      },
+      {
+        "url": "https://www.ripleys.com/stories/great-wall-of-china-from-space",
+        "stance": "contradicts",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.nbcnews.com/news/amp/wbna3131136",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.travelchinaguide.com/china_great_wall/facts/seen-from-space.htm",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.livescience.com/human-made-structures-seen-from-space",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth",
+        "stance": "contradicts",
+        "strength": "moderate"
+      },
+      {
+        "url": "https://phys.org/news/2005-05-china-wall-great-view-space.amp",
+        "stance": "contradicts",
+        "strength": "moderate"
+      }
+    ],
+    "score": 2,
+    "explanation": "None of the sources includes excerpt text, so the only evidence is their titles and URLs. Several of these clearly reject the claim. A NASA document is titled \"Great Wall less great from space,\" and an archived NASA page and a Phys.org reprint use the headline \"China's Wall Less Great in View from Space.\" A Scientific American URL reads \"no, you can't see the Great Wall of China from space.\" Al Jazeera's headline says China's astronaut \"shatters a myth,\" and Ripley's labels the claim a \"Space Myth.\" Most of the other sources only ask the question in their titles, so their stance can't be determined. No source title or URL suggests the claim is true. Taken together, the available signals point against the claim, but I can't give a lower score because the article contents weren't available.",
+    "limitations": [
+      "Every excerpt is empty, so stances come only from titles and URL slugs.",
+      "Most titles are questions or generic and give no stance information.",
+      "Several sources are duplicates or reprints of the same material (NASA/UNT archive/Phys.org, several Universe Today URLs), so they aren't independent.",
+      "No publication dates were given, so recency can't be judged.",
+      "The claim's terms are vague: 'space' could mean low orbit or farther away, and visibility conditions vary, but without the article text these nuances can't be assessed."
+    ]
+  },
+  "ttft_ms": 5370,
+  "type": "result",
+  "duration_ms": 17460,
+  "uuid": "<ID>",
+  "ttft_stream_ms": 1684,
+  "time_to_request_ms": 253,
+  "first_content_frame_ms": 1685,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-12T18:18:07.590Z"
+}

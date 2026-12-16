@@ -1,0 +1,202 @@
+{
+  "duration_api_ms": 13500,
+  "stop_reason": "tool_use",
+  "session_id": "<ID>",
+  "total_cost_usd": 0.083456,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6281,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 1660,
+    "output_tokens_details": {
+      "thinking_tokens": 178
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6281,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1660,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 6281,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6281
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 1660,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 6281,
+      "webSearchRequests": 0,
+      "costUSD": 0.083456,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 178,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 6281,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"verifiable\":false,\"assessments\":[{\"url\":\"https://Wikipedia.com/wiki/Boiling_point\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.google.co.il/amp/s/www.engineeringtoolbox.com/amp/boiling-points-water-altitude-d_1344.html\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://ebsco.com/research-starters/science/boiling-points\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://EN.wikipedia.com/wiki/Boiled\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.pewresearch.org/fact-tank/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://courses.lumenlearning.com/umes-cheminter/chapter/boiling-point/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.pewresearch.org/?p=13233\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.compoundchem.com/2016/03/22/boiling-point/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.pewresearch.org/short-reads/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://taylorandfrancis.com/knowledge/Engineering_and_technology/Mechanical_engineering/Boiling_point\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://courses.lumenlearning.com/umes-cheminter/?p=2598\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/b/Boiling_point.htm\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.thermoworks.com/bpcalc/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.omnicalculator.com/chemistry/boiling-point-altitude\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://a-z-animals.com/blog/just-how-hot-is-boiling-water-and-what-is-the-max-temperature-it-can-reach/\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://www.engineeringtoolbox.com/boiling-points-water-altitude-d_1344.html\",\"stance\":\"irrelevant\",\"strength\":\"weak\"},{\"url\":\"https://wikidoc.org/index.php/Boiling_point\",\"stance\":\"irrelevant\",\"strength\":\"weak\"}],\"score\":null,\"explanation\":\"All of the sources are about the right topic: boiling points, how the boiling point of water changes with altitude, and boiling-point calculators. But every excerpt is empty. None of the provided material states what temperature water boils at under sea-level pressure. The titles show only that the subject is covered, not what the sources say about it. Without any content, none of the sources can be counted as supporting or contradicting the claim, so the evidence is not enough to give a score.\",\"limitations\":[\"Every source excerpt is empty, so only titles and URLs could be checked.\",\"Titles show the topic but not what a source says about the claim.\",\"Several entries are near-duplicates or mirrors (Pew Research URL variants, an AMP copy of the Engineering ToolBox page, a Wikipedia mirror), so they are not independent.\",\"No publication dates are given, so recency could not be judged.\",\"Some URLs use unusual domains (Wikipedia.com, EN.wikipedia.com), which makes their reliability unclear.\",\"The wikidoc.org entry is assessed under the URL ending 'Boiling_point', but the source list gives it as 'Boiling_points'. The assessment should use the URL exactly as listed.\"]}",
+  "structured_output": {
+    "verifiable": false,
+    "assessments": [
+      {
+        "url": "https://Wikipedia.com/wiki/Boiling_point",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.google.co.il/amp/s/www.engineeringtoolbox.com/amp/boiling-points-water-altitude-d_1344.html",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://ebsco.com/research-starters/science/boiling-points",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://EN.wikipedia.com/wiki/Boiled",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.pewresearch.org/fact-tank/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://courses.lumenlearning.com/umes-cheminter/chapter/boiling-point/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.pewresearch.org/?p=13233",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.compoundchem.com/2016/03/22/boiling-point/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.pewresearch.org/short-reads/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://taylorandfrancis.com/knowledge/Engineering_and_technology/Mechanical_engineering/Boiling_point",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://courses.lumenlearning.com/umes-cheminter/?p=2598",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/b/Boiling_point.htm",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.thermoworks.com/bpcalc/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.omnicalculator.com/chemistry/boiling-point-altitude",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://a-z-animals.com/blog/just-how-hot-is-boiling-water-and-what-is-the-max-temperature-it-can-reach/",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://www.engineeringtoolbox.com/boiling-points-water-altitude-d_1344.html",
+        "stance": "irrelevant",
+        "strength": "weak"
+      },
+      {
+        "url": "https://wikidoc.org/index.php/Boiling_point",
+        "stance": "irrelevant",
+        "strength": "weak"
+      }
+    ],
+    "score": null,
+    "explanation": "All of the sources are about the right topic: boiling points, how the boiling point of water changes with altitude, and boiling-point calculators. But every excerpt is empty. None of the provided material states what temperature water boils at under sea-level pressure. The titles show only that the subject is covered, not what the sources say about it. Without any content, none of the sources can be counted as supporting or contradicting the claim, so the evidence is not enough to give a score.",
+    "limitations": [
+      "Every source excerpt is empty, so only titles and URLs could be checked.",
+      "Titles show the topic but not what a source says about the claim.",
+      "Several entries are near-duplicates or mirrors (Pew Research URL variants, an AMP copy of the Engineering ToolBox page, a Wikipedia mirror), so they are not independent.",
+      "No publication dates are given, so recency could not be judged.",
+      "Some URLs use unusual domains (Wikipedia.com, EN.wikipedia.com), which makes their reliability unclear.",
+      "The wikidoc.org entry is assessed under the URL ending 'Boiling_point', but the source list gives it as 'Boiling_points'. The assessment should use the URL exactly as listed."
+    ]
+  },
+  "ttft_ms": 3333,
+  "type": "result",
+  "duration_ms": 13771,
+  "uuid": "<ID>",
+  "ttft_stream_ms": 1733,
+  "time_to_request_ms": 250,
+  "first_content_frame_ms": 1734,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-12T18:18:07.590Z"
+}
