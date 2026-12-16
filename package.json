@@ -19,7 +19,9 @@
     "test": "vitest run",
     "check": "npm run typecheck && npm run lint && npm test",
     "spike:live": "tsx scripts/spike/run-spike.ts",
-    "spike:verify": "vitest run tests/spike"
+    "spike:verify": "vitest run tests/spike",
+    "fixtures:record-errors": "tsx scripts/fixtures/record-cli-errors.ts",
+    "search:live": "tsx scripts/search-live.ts"
   },
   "dependencies": {
     "@eslint/js": "10.0.1",

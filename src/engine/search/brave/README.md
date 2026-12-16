@@ -1,0 +1,1 @@
+Dormant fallback. Not wired, not selectable. The user decided that a failed CLI spike stops the build. It does not switch to Brave. Enabling this needs a user decision, a key-storage design and a Settings change.

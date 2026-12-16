@@ -1,0 +1,8 @@
+{
+  "case": "offline",
+  "synthetic": true,
+  "exitCode": 1,
+  "timedOut": false,
+  "stdoutLines": [],
+  "stderr": "API Error: Unable to connect to API (ECONNREFUSED)"
+}

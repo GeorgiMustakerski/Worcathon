@@ -1,0 +1,10 @@
+{
+  "case": "limit",
+  "synthetic": true,
+  "exitCode": 1,
+  "timedOut": false,
+  "stdoutLines": [
+    "{\"type\":\"result\",\"subtype\":\"success\",\"is_error\":true,\"api_error_status\":429,\"result\":\"Claude AI usage limit reached\"}"
+  ],
+  "stderr": ""
+}
